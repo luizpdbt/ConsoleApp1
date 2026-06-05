@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{35634888-8702-4E15-AC6D-6621404CE8CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExercicioCorredor", "ExercicioCorredor\ExercicioCorredor.csproj", "{88A20FD5-8E40-4946-B863-18E5E6A8A116}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaterializacaoPrematura", "MaterializacaoPrematura\MaterializacaoPrematura.csproj", "{9400B8A0-500E-49E8-8E1D-B7CC10FF2E23}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BenchMarks", "BenchMarks\BenchMarks.csproj", "{ECCF252B-538F-48CD-BB11-C854DC72F6B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35634888-8702-4E15-AC6D-6621404CE8CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35634888-8702-4E15-AC6D-6621404CE8CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35634888-8702-4E15-AC6D-6621404CE8CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35634888-8702-4E15-AC6D-6621404CE8CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88A20FD5-8E40-4946-B863-18E5E6A8A116}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88A20FD5-8E40-4946-B863-18E5E6A8A116}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88A20FD5-8E40-4946-B863-18E5E6A8A116}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88A20FD5-8E40-4946-B863-18E5E6A8A116}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9400B8A0-500E-49E8-8E1D-B7CC10FF2E23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9400B8A0-500E-49E8-8E1D-B7CC10FF2E23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9400B8A0-500E-49E8-8E1D-B7CC10FF2E23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9400B8A0-500E-49E8-8E1D-B7CC10FF2E23}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECCF252B-538F-48CD-BB11-C854DC72F6B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECCF252B-538F-48CD-BB11-C854DC72F6B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECCF252B-538F-48CD-BB11-C854DC72F6B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECCF252B-538F-48CD-BB11-C854DC72F6B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F01BD60-F29D-4322-8AA1-968532EFF394}
+	EndGlobalSection
+EndGlobal
